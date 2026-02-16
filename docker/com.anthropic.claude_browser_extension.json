@@ -1,0 +1,7 @@
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Chrome Bridge Client",
+  "path": "/usr/local/bin/claude-chrome-bridge",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/"]
+}
